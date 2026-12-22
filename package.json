@@ -1,0 +1,14 @@
+{
+  "name": "azzurro-hotel-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Node.js operations agent for the Azzurro Hotels API simulation",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "override": "node src/override.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
